@@ -1,0 +1,94 @@
+<svg width="900" height="120" viewBox="0 0 900 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.55" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="footerBg" x1="0" y1="0" x2="900" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D18" />
+    </linearGradient>
+
+    <clipPath id="footerClip">
+      <rect x="2" y="2" width="896" height="116" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .footer-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+    .footer-sub {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+    }
+  </style>
+
+  <rect x="2" y="2" width="896" height="116" rx="16" fill="url(#footerBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <g clip-path="url(#footerClip)">
+    <!-- Wave Layer 1 -->
+    <path fill="url(#waveGrad1)" d="M0,78 C150,48 300,108 450,78 C600,48 750,108 900,78 L900,120 L0,120 Z">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,78 C150,48 300,108 450,78 C600,48 750,108 900,78 L900,120 L0,120 Z;
+                M0,84 C150,108 300,48 450,84 C600,110 750,52 900,84 L900,120 L0,120 Z;
+                M0,78 C150,48 300,108 450,78 C600,48 750,108 900,78 L900,120 L0,120 Z" />
+    </path>
+
+    <!-- Wave Layer 2 -->
+    <path fill="url(#waveGrad2)" d="M0,88 C180,112 360,58 540,88 C720,116 810,68 900,88 L900,120 L0,120 Z">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,88 C180,112 360,58 540,88 C720,116 810,68 900,88 L900,120 L0,120 Z;
+                M0,76 C180,58 360,114 540,76 C720,56 810,110 900,76 L900,120 L0,120 Z;
+                M0,88 C180,112 360,58 540,88 C720,116 810,68 900,88 L900,120 L0,120 Z" />
+    </path>
+
+    <!-- Wave Layer 3 -->
+    <path fill="url(#waveGrad3)" d="M0,96 C225,74 450,116 675,92 C785,80 845,104 900,96 L900,120 L0,120 Z">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,96 C225,74 450,116 675,92 C785,80 845,104 900,96 L900,120 L0,120 Z;
+                M0,92 C225,114 450,74 675,98 C785,112 845,78 900,92 L900,120 L0,120 Z;
+                M0,96 C225,74 450,116 675,92 C785,80 845,104 900,96 L900,120 L0,120 Z" />
+    </path>
+
+    <!-- Twinkling Stars -->
+    <circle cx="95" cy="26" r="2" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="230" cy="40" r="1.8" fill="#A855F7">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="670" cy="36" r="2" fill="#EC4899">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="810" cy="24" r="1.8" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.2;1" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Centered Footer Copy -->
+    <text x="450" y="42" text-anchor="middle" class="footer-title" fill="#F8FAFC">
+      Crafted with curiosity, clean architecture &amp; open-source spirit
+    </text>
+    <text x="450" y="63" text-anchor="middle" class="footer-sub" fill="#94A3B8">
+      Raj Jasani • India • github.com/RajJasani
+    </text>
+  </g>
+</svg>
