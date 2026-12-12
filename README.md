@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Raj Jasani — Software Engineer, Applied AI & Full-Stack" width="100%" />
+  <img src="assets/identity-card.svg" alt="Raj Jasani — Scanning Identity Card" width="100%" />
 </p>
 
 <p align="center">

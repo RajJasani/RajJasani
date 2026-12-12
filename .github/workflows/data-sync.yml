@@ -22,6 +22,7 @@ jobs:
       - name: Validate Asset & Endpoint Integrity
         run: |
           echo "Syncing GitHub Profile telemetry for RajJasani..."
+          test -f assets/identity-card.svg && echo "✓ Identity Card SVG verified"
           test -f assets/header.svg && echo "✓ Header SVG verified"
           test -f assets/profile-avatar.png && echo "✓ Profile Avatar verified"
           test -f README.md && echo "✓ README verified"
