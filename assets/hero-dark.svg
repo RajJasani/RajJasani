@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="560" viewBox="0 0 1200 560" fill="none" role="img" aria-label="Raj Jasani — Systems, AI &amp; Web. A camera viewfinder hunts across open tabs and notes, then locks focus onto the name and portrait.">
+  <defs>
+    <clipPath id="frameClip">
+      <rect x="6" y="6" width="1188" height="548" rx="18" />
+    </clipPath>
+    <clipPath id="portraitClip">
+      <circle cx="905" cy="276" r="88" />
+    </clipPath>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="60%" stop-color="#0D1017" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.48" />
+    </radialGradient>
+    <pattern id="viewDots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8B949E" fill-opacity="0.16" />
+    </pattern>
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+    .dr { animation: drift 8s ease-in-out infinite; }
+    .rec { animation: blink 1.2s steps(1) infinite; }
+    .huntCard { animation: huntRecede 2.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .reticleMove { animation: reticleHunt 2.35s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .reticleCol { animation: lockTint 2.4s step-end forwards; }
+    .subjectFocus { animation: snapIn 0.85s cubic-bezier(0.16, 1, 0.3, 1) 2.15s both; }
+    .tagIn { animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 2.45s both; }
+    .afHunt { animation: hideAtLock 2.35s step-end forwards; }
+    .afLock { animation: showAtLock 2.35s step-end forwards; }
+    .sweepLine { animation: sweepX 2.3s cubic-bezier(0.4, 0, 0.2, 1) 0.15s both; }
+
+    @keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(6px, -5px); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+    @keyframes huntRecede {
+      0% { opacity: 0.96; transform: scale(1); }
+      78% { opacity: 0.92; transform: scale(0.99); }
+      100% { opacity: 0.24; transform: scale(0.96); }
+    }
+    @keyframes reticleHunt {
+      0% { transform: translate(115px, 115px) scale(0.75); }
+      32% { transform: translate(695px, 108px) scale(0.82); }
+      64% { transform: translate(295px, 345px) scale(0.78); }
+      100% { transform: translate(390px, 245px) scale(1); }
+    }
+    @keyframes lockTint {
+      0% { stroke: #F59E0B; }
+      100% { stroke: #34D399; }
+    }
+    @keyframes snapIn {
+      0% { opacity: 0; transform: scale(1.06); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes slideUp {
+      0% { opacity: 0; transform: translateY(12px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes hideAtLock { 0% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes showAtLock { 0% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes sweepX {
+      0% { transform: translateX(-180px); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.85; }
+      100% { transform: translateX(1260px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dr, .rec, .huntCard, .reticleMove, .reticleCol, .subjectFocus, .tagIn, .afHunt, .afLock, .sweepLine {
+        animation: none !important;
+      }
+      .huntCard { opacity: 0.24; }
+      .reticleMove { transform: translate(390px, 245px); }
+      .reticleCol { stroke: #34D399; }
+      .subjectFocus, .tagIn, .afLock { opacity: 1; }
+      .afHunt, .sweepLine { opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Background -->
+    <rect x="6" y="6" width="1188" height="548" fill="#0D1017" />
+    <rect x="6" y="6" width="1188" height="548" fill="url(#viewDots)" />
+
+    <!-- Monthly Commit Bokeh -->
+    <g>
+      <circle cx="140" cy="130" r="14.0" fill="#F59E0B" fill-opacity="0.05" class="dr" style="animation-duration:7s"/>
+      <circle cx="260" cy="420" r="14.0" fill="#FB923C" fill-opacity="0.05" class="dr" style="animation-duration:8s"/>
+      <circle cx="390" cy="95" r="14.0" fill="#F59E0B" fill-opacity="0.05" class="dr" style="animation-duration:9s"/>
+      <circle cx="490" cy="455" r="14.0" fill="#FB923C" fill-opacity="0.05" class="dr" style="animation-duration:10s"/>
+      <circle cx="610" cy="145" r="14.0" fill="#F59E0B" fill-opacity="0.05" class="dr" style="animation-duration:11s"/>
+      <circle cx="735" cy="430" r="14.0" fill="#FB923C" fill-opacity="0.05" class="dr" style="animation-duration:7s"/>
+      <circle cx="850" cy="110" r="14.3" fill="#F59E0B" fill-opacity="0.051" class="dr" style="animation-duration:8s"/>
+      <circle cx="960" cy="410" r="14.0" fill="#FB923C" fill-opacity="0.05" class="dr" style="animation-duration:9s"/>
+      <circle cx="1060" cy="165" r="56.0" fill="#F59E0B" fill-opacity="0.27" class="dr" style="animation-duration:10s"/>
+      <circle cx="320" cy="280" r="35.4" fill="#FB923C" fill-opacity="0.162" class="dr" style="animation-duration:11s"/>
+      <circle cx="790" cy="270" r="46.8" fill="#F59E0B" fill-opacity="0.222" class="dr" style="animation-duration:7s"/>
+      <circle cx="1030" cy="315" r="20.8" fill="#FB923C" fill-opacity="0.085" class="dr" style="animation-duration:8s"/>
+    </g>
+
+    <!-- Background Out-of-Focus Context Cards (Recede on Focus Lock) -->
+    <g class="huntCard">
+      <!-- Tab 1: ZeroPlate -->
+      <g transform="translate(88, 92) rotate(-2)">
+        <rect x="0" y="0" width="248" height="72" rx="10" fill="#151923" stroke="#2A3142" stroke-width="1.2" />
+        <circle cx="18" cy="22" r="4.5" fill="#F59E0B" />
+        <text x="32" y="26" class="mono" fill="#F1F5F9" font-size="13" font-weight="700">ZeroPlate_ai</text>
+        <text x="18" y="50" class="mono" fill="#8B949E" font-size="11">TypeScript · surplus routing</text>
+      </g>
+
+      <!-- Tab 2: Live Commit Ticker -->
+      <g transform="translate(650, 86) rotate(1.5)">
+        <rect x="0" y="0" width="276" height="64" rx="10" fill="#151923" stroke="#2A3142" stroke-width="1.2" />
+        <text x="18" y="26" class="mono" fill="#34D399" font-size="11.5" font-weight="700">● HF-1: 4d · 110 commits</text>
+        <text x="18" y="47" class="mono" fill="#8B949E" font-size="11">381 contributions · 18 repos</text>
+      </g>
+
+      <!-- Sticky Note -->
+      <g transform="translate(230, 355) rotate(-3)">
+        <rect x="0" y="0" width="240" height="106" rx="4" fill="#FEF08A" />
+        <rect x="0" y="0" width="240" height="18" fill="#EAB308" fill-opacity="0.45" />
+        <text x="16" y="44" class="sans" fill="#1F2937" font-size="13.5" font-weight="600">build things that outlast</text>
+        <text x="16" y="64" class="sans" fill="#1F2937" font-size="13.5" font-weight="600">the hackathon weekend.</text>
+        <text x="16" y="90" class="mono" fill="#713F12" font-size="10.5">— note to self, 02:14am</text>
+      </g>
+    </g>
+
+    <!-- Viewfinder HUD Chrome -->
+    <g>
+      <!-- Top HUD -->
+      <circle cx="42" cy="36" r="5" fill="#EF4444" class="rec" />
+      <text x="55" y="40.5" class="mono" fill="#F1F5F9" font-size="12" font-weight="700" letter-spacing="1">REC</text>
+      <text x="98" y="40.5" class="mono" fill="#8B949E" font-size="11.5">35mm  f/1.4  1/125s  ISO 200</text>
+
+      <!-- AF Status Top Right -->
+      <g class="afHunt">
+        <rect x="986" y="24" width="176" height="24" rx="6" fill="#151923" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1" />
+        <text x="1074" y="40" text-anchor="middle" class="mono" fill="#F59E0B" font-size="11" font-weight="700" letter-spacing="0.8">AF-C // HUNTING</text>
+      </g>
+      <g class="afLock">
+        <rect x="986" y="24" width="176" height="24" rx="6" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.7" stroke-width="1" />
+        <text x="1074" y="40" text-anchor="middle" class="mono" fill="#34D399" font-size="11" font-weight="700" letter-spacing="0.8">AF-S // LOCKED ✓</text>
+      </g>
+
+      <!-- Corner Viewfinder Crop Marks -->
+      <path d="M28 74 L28 54 L48 54" stroke="#8B949E" stroke-opacity="0.55" stroke-width="1.8" />
+      <path d="M1152 54 L1172 54 L1172 74" stroke="#8B949E" stroke-opacity="0.55" stroke-width="1.8" />
+      <path d="M28 486 L28 506 L48 506" stroke="#8B949E" stroke-opacity="0.55" stroke-width="1.8" />
+      <path d="M1152 506 L1172 506 L1172 486" stroke="#8B949E" stroke-opacity="0.55" stroke-width="1.8" />
+
+      <!-- Bottom HUD -->
+      <text x="42" y="524" class="mono" fill="#8B949E" font-size="11">FRAME 0018 // @RajJasani</text>
+      <text x="1158" y="524" text-anchor="end" class="mono" fill="#8B949E" font-size="11">THEME: AMBER · DARK</text>
+    </g>
+
+    <!-- Hunting Autofocus Reticle -->
+    <g class="reticleMove">
+      <g transform="translate(-84, -52)">
+        <path class="reticleCol" d="M0 24 L0 0 L24 0" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" />
+        <path class="reticleCol" d="M144 0 L168 0 L168 24" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" />
+        <path class="reticleCol" d="M0 80 L0 104 L24 104" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" />
+        <path class="reticleCol" d="M144 104 L168 104 L168 80" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" />
+        <line class="reticleCol" x1="76" y1="52" x2="92" y2="52" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.7" />
+        <line class="reticleCol" x1="84" y1="44" x2="84" y2="60" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.7" />
+      </g>
+    </g>
+
+    <!-- Locked Subject: Name + Studio Portrait -->
+    <g class="subjectFocus">
+      <!-- Backdrop pill for contrast -->
+      <rect x="118" y="162" width="964" height="232" rx="18" fill="#151923" fill-opacity="0.88" stroke="#2A3142" stroke-width="1.5" />
+
+      <!-- Left Typography -->
+      <text x="164" y="216" class="mono" fill="#F59E0B" font-size="12.5" font-weight="700" letter-spacing="1.6">RAJ JASANI // INDIA</text>
+      <text x="162" y="294" class="sans" fill="#F1F5F9" font-size="74" font-weight="800" letter-spacing="-2.2">Raj Jasani</text>
+
+      <g class="tagIn">
+        <text x="164" y="336" class="sans" fill="#8B949E" font-size="20" font-weight="500">
+          Systems, Applied AI &amp; Full-Stack <tspan fill="#F59E0B">·</tspan> shipping quiet, fast tools
+        </text>
+        <text x="164" y="368" class="mono" fill="#8B949E" font-size="12.5">
+          <tspan fill="#34D399">●</tspan> ZeroPlate_ai · PotionPulse · RepoQuest · Jasani.dev
+        </text>
+      </g>
+
+      <!-- Right Studio Portrait Lens -->
+      <circle cx="905" cy="276" r="102" stroke="#2A3142" stroke-width="1.2" stroke-dasharray="5 5" />
+      <circle cx="905" cy="276" r="93" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="2" />
+      <image x="817" y="188" width="176" height="176" preserveAspectRatio="xMidYMid slice"
+             clip-path="url(#portraitClip)"
+             href="data:image/jpeg;base64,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" />
+      <rect x="854" y="352" width="102" height="22" rx="11" fill="#0D1017" stroke="#34D399" stroke-width="1.2" />
+      <text x="905" y="366.5" text-anchor="middle" class="mono" fill="#34D399" font-size="10" font-weight="700">@RajJasani</text>
+    </g>
+
+    <!-- Optical Focus Scan Sweep -->
+    <rect class="sweepLine" x="0" y="6" width="160" height="548" fill="url(#scanSweep)" />
+
+    <!-- Subtle Vignette -->
+    <rect x="6" y="6" width="1188" height="548" fill="url(#vignette)" pointer-events="none" />
+  </g>
+
+  <rect x="6" y="6" width="1188" height="548" rx="18" stroke="#2A3142" stroke-width="1.5" />
+</svg>
