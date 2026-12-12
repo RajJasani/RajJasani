@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" fill="none" role="img" aria-label="Signal telemetry for RajJasani: 381 contributions over 37 active days, longest streak 4 days.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" fill="none" role="img" aria-label="Signal telemetry timeline for RajJasani: 381 contributions over 37 active days, longest streak 4 days.">
   <defs>
     <clipPath id="winClip">
       <rect x="6" y="6" width="1188" height="568" rx="16" />
@@ -27,52 +27,44 @@
   </style>
 
   <g clip-path="url(#winClip)">
-    <!-- Browser Window Background -->
-    <rect x="6" y="6" width="1188" height="568" fill="#0D1017" />
+    <rect x="6" y="6" width="1188" height="568" fill="#0A0C10" />
 
-    <!-- Browser Tab Bar -->
-    <rect x="6" y="6" width="1188" height="46" fill="#151923" />
-    <line x1="6" y1="52" x2="1194" y2="52" stroke="#2A3142" stroke-width="1" />
+    <!-- Editing Suite Header Bar -->
+    <rect x="6" y="6" width="1188" height="46" fill="#121620" />
+    <line x1="6" y1="52" x2="1194" y2="52" stroke="#262E3F" stroke-width="1" />
     <circle cx="30" cy="29" r="5.5" fill="#FF5F57" />
     <circle cx="50" cy="29" r="5.5" fill="#FEBC2E" />
     <circle cx="70" cy="29" r="5.5" fill="#28C840" />
 
-    <!-- Active Tab -->
-    <path d="M96 52 Q104 52 104 44 V22 Q104 14 112 14 H322 Q330 14 330 22 V44 Q330 52 338 52 Z" fill="#0D1017" />
+    <path d="M96 52 Q104 52 104 44 V22 Q104 14 112 14 H338 Q346 14 346 22 V44 Q346 52 354 52 Z" fill="#0A0C10" />
     <circle cx="124" cy="33" r="4" fill="#34D399" />
-    <text x="136" y="37" class="mono" fill="#F1F5F9" font-size="11.5" font-weight="600">signal — RajJasani</text>
+    <text x="136" y="37" class="mono" fill="#F4F4F5" font-size="11.5" font-weight="600">signal.mov — RajJasani</text>
 
-    <!-- Right Tab Sync Status -->
-    <rect x="936" y="18" width="234" height="24" rx="12" fill="#1C212E" stroke="#2A3142" stroke-width="1" />
-    <text x="1053" y="34" text-anchor="middle" class="mono" fill="#8B949E" font-size="10.5">synced 2026-12-12 · amber/dark</text>
+    <rect x="930" y="18" width="240" height="24" rx="12" fill="#1A202E" stroke="#262E3F" stroke-width="1" />
+    <text x="1050" y="34" text-anchor="middle" class="mono" fill="#8B949E" font-size="10.5">synced 2026-12-12 · amber/dark</text>
 
     <!-- Seismograph Header -->
-    <text x="44" y="88" class="mono" fill="#F59E0B" font-size="11" font-weight="700" letter-spacing="1.2">365-DAY CONTRIBUTION SEISMOGRAPH</text>
-    <text x="1156" y="88" text-anchor="end" class="mono" fill="#8B949E" font-size="11">peak day: 64 commits (2026-11-01)</text>
+    <text x="44" y="88" class="mono" fill="#F59E0B" font-size="11" font-weight="700" letter-spacing="1.2">TIMELINE // 365-DAY AUDIO-COMMIT WAVEFORM</text>
+    <text x="1156" y="88" text-anchor="end" class="mono" fill="#8B949E" font-size="11">peak take: 64 commits (2026-11-01)</text>
 
-    <!-- Horizontal Grid Lines -->
-    <line x1="44" y1="132" x2="1156" y2="132" stroke="#1F2636" stroke-width="1" stroke-dasharray="3 4" />
-    <line x1="44" y1="208" x2="1156" y2="208" stroke="#1F2636" stroke-width="1" stroke-dasharray="3 4" />
-    <line x1="44" y1="284" x2="1156" y2="284" stroke="#2A3142" stroke-width="1.2" />
+    <line x1="44" y1="132" x2="1156" y2="132" stroke="#1D2433" stroke-width="1" stroke-dasharray="3 4" />
+    <line x1="44" y1="208" x2="1156" y2="208" stroke="#1D2433" stroke-width="1" stroke-dasharray="3 4" />
+    <line x1="44" y1="284" x2="1156" y2="284" stroke="#262E3F" stroke-width="1.2" />
 
-    <!-- Sprint Highlight Bands -->
     <rect x="896.4" y="116" width="12.1" height="172" rx="2" fill="#F59E0B" fill-opacity="0.13" />
     <rect x="908.6" y="116" width="15.2" height="172" rx="2" fill="#F59E0B" fill-opacity="0.13" />
-    <text x="916.2" y="109" text-anchor="middle" class="mono" fill="#F59E0B" font-size="10" font-weight="700">HF-1 (4d · 110)</text>
+    <text x="916.2" y="109" text-anchor="middle" class="mono" fill="#F59E0B" font-size="10" font-weight="700">ACT I (4d · 110)</text>
     <rect x="930.0" y="116" width="9.1" height="172" rx="2" fill="#F59E0B" fill-opacity="0.13" />
     <rect x="1021.6" y="116" width="12.1" height="172" rx="2" fill="#F59E0B" fill-opacity="0.13" />
     <rect x="1033.9" y="116" width="12.1" height="172" rx="2" fill="#F59E0B" fill-opacity="0.13" />
     <rect x="1061.4" y="116" width="9.1" height="172" rx="2" fill="#F59E0B" fill-opacity="0.13" />
 
-    <!-- Waveform Area + Path -->
     <polygon points="44,284 44.0,284.0 47.1,284.0 50.1,284.0 53.2,284.0 56.2,284.0 59.3,284.0 62.3,284.0 65.4,284.0 68.4,284.0 71.5,284.0 74.5,284.0 77.6,284.0 80.7,284.0 83.7,284.0 86.8,284.0 89.8,284.0 92.9,284.0 95.9,284.0 99.0,284.0 102.0,284.0 105.1,284.0 108.2,284.0 111.2,284.0 114.3,284.0 117.3,284.0 120.4,284.0 123.4,284.0 126.5,284.0 129.5,284.0 132.6,284.0 135.6,284.0 138.7,284.0 141.8,284.0 144.8,284.0 147.9,284.0 150.9,284.0 154.0,284.0 157.0,284.0 160.1,284.0 163.1,284.0 166.2,284.0 169.3,284.0 172.3,284.0 175.4,284.0 178.4,284.0 181.5,284.0 184.5,284.0 187.6,284.0 190.6,284.0 193.7,284.0 196.7,284.0 199.8,284.0 202.9,284.0 205.9,284.0 209.0,284.0 212.0,284.0 215.1,284.0 218.1,284.0 221.2,284.0 224.2,284.0 227.3,284.0 230.4,284.0 233.4,284.0 236.5,284.0 239.5,284.0 242.6,284.0 245.6,284.0 248.7,284.0 251.7,284.0 254.8,284.0 257.8,284.0 260.9,284.0 264.0,284.0 267.0,284.0 270.1,284.0 273.1,284.0 276.2,284.0 279.2,284.0 282.3,284.0 285.3,284.0 288.4,284.0 291.5,284.0 294.5,284.0 297.6,284.0 300.6,284.0 303.7,284.0 306.7,284.0 309.8,284.0 312.8,284.0 315.9,284.0 318.9,284.0 322.0,284.0 325.1,284.0 328.1,284.0 331.2,284.0 334.2,284.0 337.3,284.0 340.3,284.0 343.4,284.0 346.4,284.0 349.5,284.0 352.5,284.0 355.6,284.0 358.7,284.0 361.7,284.0 364.8,284.0 367.8,284.0 370.9,284.0 373.9,284.0 377.0,284.0 380.0,284.0 383.1,284.0 386.2,284.0 389.2,284.0 392.3,284.0 395.3,284.0 398.4,284.0 401.4,284.0 404.5,284.0 407.5,284.0 410.6,284.0 413.6,284.0 416.7,284.0 419.8,284.0 422.8,284.0 425.9,284.0 428.9,284.0 432.0,284.0 435.0,284.0 438.1,284.0 441.1,284.0 444.2,284.0 447.3,284.0 450.3,284.0 453.4,284.0 456.4,284.0 459.5,284.0 462.5,284.0 465.6,284.0 468.6,284.0 471.7,284.0 474.7,284.0 477.8,284.0 480.9,284.0 483.9,284.0 487.0,284.0 490.0,284.0 493.1,284.0 496.1,284.0 499.2,284.0 502.2,284.0 505.3,284.0 508.4,284.0 511.4,284.0 514.5,284.0 517.5,284.0 520.6,284.0 523.6,284.0 526.7,284.0 529.7,284.0 532.8,284.0 535.8,284.0 538.9,284.0 542.0,284.0 545.0,284.0 548.1,284.0 551.1,284.0 554.2,284.0 557.2,284.0 560.3,284.0 563.3,284.0 566.4,284.0 569.5,284.0 572.5,284.0 575.6,284.0 578.6,284.0 581.7,284.0 584.7,284.0 587.8,284.0 590.8,284.0 593.9,284.0 596.9,284.0 600.0,284.0 603.1,284.0 606.1,284.0 609.2,284.0 612.2,284.0 615.3,284.0 618.3,284.0 621.4,284.0 624.4,284.0 627.5,284.0 630.5,284.0 633.6,284.0 636.7,284.0 639.7,284.0 642.8,284.0 645.8,284.0 648.9,284.0 651.9,284.0 655.0,284.0 658.0,284.0 661.1,284.0 664.2,284.0 667.2,284.0 670.3,284.0 673.3,284.0 676.4,284.0 679.4,265.0 682.5,284.0 685.5,284.0 688.6,284.0 691.6,284.0 694.7,284.0 697.8,284.0 700.8,284.0 703.9,284.0 706.9,284.0 710.0,284.0 713.0,284.0 716.1,284.0 719.1,284.0 722.2,284.0 725.3,284.0 728.3,284.0 731.4,284.0 734.4,284.0 737.5,284.0 740.5,284.0 743.6,284.0 746.6,284.0 749.7,284.0 752.7,284.0 755.8,284.0 758.9,284.0 761.9,284.0 765.0,284.0 768.0,284.0 771.1,284.0 774.1,284.0 777.2,284.0 780.2,284.0 783.3,284.0 786.4,284.0 789.4,284.0 792.5,284.0 795.5,284.0 798.6,284.0 801.6,284.0 804.7,284.0 807.7,284.0 810.8,284.0 813.8,284.0 816.9,284.0 820.0,284.0 823.0,284.0 826.1,284.0 829.1,284.0 832.2,284.0 835.2,284.0 838.3,284.0 841.3,284.0 844.4,284.0 847.5,284.0 850.5,284.0 853.6,284.0 856.6,284.0 859.7,284.0 862.7,284.0 865.8,284.0 868.8,284.0 871.9,284.0 874.9,284.0 878.0,284.0 881.1,284.0 884.1,284.0 887.2,284.0 890.2,284.0 893.3,284.0 896.3,284.0 899.4,183.5 902.4,237.5 905.5,257.1 908.5,284.0 911.6,183.5 914.7,208.0 917.7,208.0 920.8,149.6 923.8,284.0 926.9,284.0 929.9,284.0 933.0,227.0 936.0,181.7 939.1,284.0 942.2,284.0 945.2,284.0 948.3,284.0 951.3,284.0 954.4,284.0 957.4,284.0 960.5,284.0 963.5,241.5 966.6,284.0 969.6,284.0 972.7,284.0 975.8,265.0 978.8,257.1 981.9,284.0 984.9,284.0 988.0,265.0 991.0,265.0 994.1,284.0 997.1,284.0 1000.2,284.0 1003.3,284.0 1006.3,284.0 1009.4,257.1 1012.4,257.1 1015.5,257.1 1018.5,284.0 1021.6,284.0 1024.6,265.0 1027.7,174.9 1030.7,132.0 1033.8,284.0 1036.9,223.9 1039.9,223.9 1043.0,257.1 1046.0,284.0 1049.1,284.0 1052.1,284.0 1055.2,284.0 1058.2,284.0 1061.3,284.0 1064.4,205.7 1067.4,246.0 1070.5,284.0 1073.5,284.0 1076.6,284.0 1079.6,284.0 1082.7,246.0 1085.7,241.5 1088.8,284.0 1091.8,284.0 1094.9,284.0 1098.0,257.1 1101.0,284.0 1104.1,284.0 1107.1,257.1 1110.2,265.0 1113.2,284.0 1116.3,284.0 1119.3,284.0 1122.4,265.0 1125.5,246.0 1128.5,265.0 1131.6,251.1 1134.6,284.0 1137.7,284.0 1140.7,284.0 1143.8,284.0 1146.8,284.0 1149.9,210.4 1152.9,284.0 1156.0,265.0 1156.0,284" fill="url(#areaGrad)" />
     <polyline points="44.0,284.0 47.1,284.0 50.1,284.0 53.2,284.0 56.2,284.0 59.3,284.0 62.3,284.0 65.4,284.0 68.4,284.0 71.5,284.0 74.5,284.0 77.6,284.0 80.7,284.0 83.7,284.0 86.8,284.0 89.8,284.0 92.9,284.0 95.9,284.0 99.0,284.0 102.0,284.0 105.1,284.0 108.2,284.0 111.2,284.0 114.3,284.0 117.3,284.0 120.4,284.0 123.4,284.0 126.5,284.0 129.5,284.0 132.6,284.0 135.6,284.0 138.7,284.0 141.8,284.0 144.8,284.0 147.9,284.0 150.9,284.0 154.0,284.0 157.0,284.0 160.1,284.0 163.1,284.0 166.2,284.0 169.3,284.0 172.3,284.0 175.4,284.0 178.4,284.0 181.5,284.0 184.5,284.0 187.6,284.0 190.6,284.0 193.7,284.0 196.7,284.0 199.8,284.0 202.9,284.0 205.9,284.0 209.0,284.0 212.0,284.0 215.1,284.0 218.1,284.0 221.2,284.0 224.2,284.0 227.3,284.0 230.4,284.0 233.4,284.0 236.5,284.0 239.5,284.0 242.6,284.0 245.6,284.0 248.7,284.0 251.7,284.0 254.8,284.0 257.8,284.0 260.9,284.0 264.0,284.0 267.0,284.0 270.1,284.0 273.1,284.0 276.2,284.0 279.2,284.0 282.3,284.0 285.3,284.0 288.4,284.0 291.5,284.0 294.5,284.0 297.6,284.0 300.6,284.0 303.7,284.0 306.7,284.0 309.8,284.0 312.8,284.0 315.9,284.0 318.9,284.0 322.0,284.0 325.1,284.0 328.1,284.0 331.2,284.0 334.2,284.0 337.3,284.0 340.3,284.0 343.4,284.0 346.4,284.0 349.5,284.0 352.5,284.0 355.6,284.0 358.7,284.0 361.7,284.0 364.8,284.0 367.8,284.0 370.9,284.0 373.9,284.0 377.0,284.0 380.0,284.0 383.1,284.0 386.2,284.0 389.2,284.0 392.3,284.0 395.3,284.0 398.4,284.0 401.4,284.0 404.5,284.0 407.5,284.0 410.6,284.0 413.6,284.0 416.7,284.0 419.8,284.0 422.8,284.0 425.9,284.0 428.9,284.0 432.0,284.0 435.0,284.0 438.1,284.0 441.1,284.0 444.2,284.0 447.3,284.0 450.3,284.0 453.4,284.0 456.4,284.0 459.5,284.0 462.5,284.0 465.6,284.0 468.6,284.0 471.7,284.0 474.7,284.0 477.8,284.0 480.9,284.0 483.9,284.0 487.0,284.0 490.0,284.0 493.1,284.0 496.1,284.0 499.2,284.0 502.2,284.0 505.3,284.0 508.4,284.0 511.4,284.0 514.5,284.0 517.5,284.0 520.6,284.0 523.6,284.0 526.7,284.0 529.7,284.0 532.8,284.0 535.8,284.0 538.9,284.0 542.0,284.0 545.0,284.0 548.1,284.0 551.1,284.0 554.2,284.0 557.2,284.0 560.3,284.0 563.3,284.0 566.4,284.0 569.5,284.0 572.5,284.0 575.6,284.0 578.6,284.0 581.7,284.0 584.7,284.0 587.8,284.0 590.8,284.0 593.9,284.0 596.9,284.0 600.0,284.0 603.1,284.0 606.1,284.0 609.2,284.0 612.2,284.0 615.3,284.0 618.3,284.0 621.4,284.0 624.4,284.0 627.5,284.0 630.5,284.0 633.6,284.0 636.7,284.0 639.7,284.0 642.8,284.0 645.8,284.0 648.9,284.0 651.9,284.0 655.0,284.0 658.0,284.0 661.1,284.0 664.2,284.0 667.2,284.0 670.3,284.0 673.3,284.0 676.4,284.0 679.4,265.0 682.5,284.0 685.5,284.0 688.6,284.0 691.6,284.0 694.7,284.0 697.8,284.0 700.8,284.0 703.9,284.0 706.9,284.0 710.0,284.0 713.0,284.0 716.1,284.0 719.1,284.0 722.2,284.0 725.3,284.0 728.3,284.0 731.4,284.0 734.4,284.0 737.5,284.0 740.5,284.0 743.6,284.0 746.6,284.0 749.7,284.0 752.7,284.0 755.8,284.0 758.9,284.0 761.9,284.0 765.0,284.0 768.0,284.0 771.1,284.0 774.1,284.0 777.2,284.0 780.2,284.0 783.3,284.0 786.4,284.0 789.4,284.0 792.5,284.0 795.5,284.0 798.6,284.0 801.6,284.0 804.7,284.0 807.7,284.0 810.8,284.0 813.8,284.0 816.9,284.0 820.0,284.0 823.0,284.0 826.1,284.0 829.1,284.0 832.2,284.0 835.2,284.0 838.3,284.0 841.3,284.0 844.4,284.0 847.5,284.0 850.5,284.0 853.6,284.0 856.6,284.0 859.7,284.0 862.7,284.0 865.8,284.0 868.8,284.0 871.9,284.0 874.9,284.0 878.0,284.0 881.1,284.0 884.1,284.0 887.2,284.0 890.2,284.0 893.3,284.0 896.3,284.0 899.4,183.5 902.4,237.5 905.5,257.1 908.5,284.0 911.6,183.5 914.7,208.0 917.7,208.0 920.8,149.6 923.8,284.0 926.9,284.0 929.9,284.0 933.0,227.0 936.0,181.7 939.1,284.0 942.2,284.0 945.2,284.0 948.3,284.0 951.3,284.0 954.4,284.0 957.4,284.0 960.5,284.0 963.5,241.5 966.6,284.0 969.6,284.0 972.7,284.0 975.8,265.0 978.8,257.1 981.9,284.0 984.9,284.0 988.0,265.0 991.0,265.0 994.1,284.0 997.1,284.0 1000.2,284.0 1003.3,284.0 1006.3,284.0 1009.4,257.1 1012.4,257.1 1015.5,257.1 1018.5,284.0 1021.6,284.0 1024.6,265.0 1027.7,174.9 1030.7,132.0 1033.8,284.0 1036.9,223.9 1039.9,223.9 1043.0,257.1 1046.0,284.0 1049.1,284.0 1052.1,284.0 1055.2,284.0 1058.2,284.0 1061.3,284.0 1064.4,205.7 1067.4,246.0 1070.5,284.0 1073.5,284.0 1076.6,284.0 1079.6,284.0 1082.7,246.0 1085.7,241.5 1088.8,284.0 1091.8,284.0 1094.9,284.0 1098.0,257.1 1101.0,284.0 1104.1,284.0 1107.1,257.1 1110.2,265.0 1113.2,284.0 1116.3,284.0 1119.3,284.0 1122.4,265.0 1125.5,246.0 1128.5,265.0 1131.6,251.1 1134.6,284.0 1137.7,284.0 1140.7,284.0 1143.8,284.0 1146.8,284.0 1149.9,210.4 1152.9,284.0 1156.0,265.0" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="waveDraw" />
 
-    <!-- Live Endpoint Dot -->
     <circle cx="1156.0" cy="265.0" r="5" fill="#34D399" fill-opacity="0.35" class="livePulse" />
     <circle cx="1156.0" cy="265.0" r="3.5" fill="#34D399" />
 
-    <!-- Month Labels -->
     <text x="44.0" y="304" class="mono" fill="#8B949E" font-size="10">Dec</text>
     <text x="102.0" y="304" class="mono" fill="#8B949E" font-size="10">Jan</text>
     <text x="196.7" y="304" class="mono" fill="#8B949E" font-size="10">Feb</text>
@@ -87,31 +79,30 @@
     <text x="1030.7" y="304" class="mono" fill="#8B949E" font-size="10">Nov</text>
     <text x="1122.4" y="304" class="mono" fill="#8B949E" font-size="10">Dec</text>
 
-    <!-- Divider -->
-    <line x1="44" y1="326" x2="1156" y2="326" stroke="#2A3142" stroke-width="1" />
+    <line x1="44" y1="326" x2="1156" y2="326" stroke="#262E3F" stroke-width="1" />
 
     <!-- Card 1: Counters -->
-    <rect x="44" y="346" width="352" height="198" rx="12" fill="#151923" stroke="#2A3142" stroke-width="1.2" />
-    <text x="66" y="374" class="mono" fill="#8B949E" font-size="11" font-weight="700" letter-spacing="1">COUNTERS</text>
+    <rect x="44" y="346" width="352" height="198" rx="12" fill="#121620" stroke="#262E3F" stroke-width="1.2" />
+    <text x="66" y="374" class="mono" fill="#8B949E" font-size="11" font-weight="700" letter-spacing="1">PRODUCTION COUNTERS</text>
 
-    <text x="66" y="418" class="sans" fill="#F1F5F9" font-size="28" font-weight="800">381</text>
-    <text x="66" y="435" class="mono" fill="#8B949E" font-size="10.5">contributions (12m)</text>
+    <text x="66" y="418" class="sans" fill="#F4F4F5" font-size="28" font-weight="800">381</text>
+    <text x="66" y="435" class="mono" fill="#8B949E" font-size="10.5">takes (12m commits)</text>
 
     <text x="230" y="418" class="sans" fill="#F59E0B" font-size="28" font-weight="800">37</text>
-    <text x="230" y="435" class="mono" fill="#8B949E" font-size="10.5">active days</text>
+    <text x="230" y="435" class="mono" fill="#8B949E" font-size="10.5">shoot days</text>
 
-    <text x="66" y="488" class="sans" fill="#F1F5F9" font-size="26" font-weight="800">4d</text>
-    <text x="66" y="505" class="mono" fill="#8B949E" font-size="10.5">longest streak</text>
+    <text x="66" y="488" class="sans" fill="#F4F4F5" font-size="26" font-weight="800">4d</text>
+    <text x="66" y="505" class="mono" fill="#8B949E" font-size="10.5">longest run</text>
 
-    <text x="230" y="488" class="sans" fill="#F1F5F9" font-size="26" font-weight="800">18</text>
-    <text x="230" y="505" class="mono" fill="#8B949E" font-size="10.5">public repos</text>
+    <text x="230" y="488" class="sans" fill="#F4F4F5" font-size="26" font-weight="800">18</text>
+    <text x="230" y="505" class="mono" fill="#8B949E" font-size="10.5">public reels</text>
 
-    <text x="66" y="530" class="mono" fill="#8B949E" font-size="10">followers: 1 · joined 2026</text>
+    <text x="66" y="530" class="mono" fill="#8B949E" font-size="10">followers: 1 · debuted 2026</text>
 
     <!-- Card 2: Weekly Cadence -->
-    <rect x="416" y="346" width="348" height="198" rx="12" fill="#151923" stroke="#2A3142" stroke-width="1.2" />
-    <text x="438" y="374" class="mono" fill="#8B949E" font-size="11" font-weight="700" letter-spacing="1">WEEKLY CADENCE</text>
-    <text x="742" y="374" text-anchor="end" class="mono" fill="#F59E0B" font-size="10.5" font-weight="700">busiest: Sat</text>
+    <rect x="416" y="346" width="348" height="198" rx="12" fill="#121620" stroke="#262E3F" stroke-width="1.2" />
+    <text x="438" y="374" class="mono" fill="#8B949E" font-size="11" font-weight="700" letter-spacing="1">SHOOTING CADENCE</text>
+    <text x="742" y="374" text-anchor="end" class="mono" fill="#F59E0B" font-size="10.5" font-weight="700">peak: Sat</text>
     <rect x="442" y="476.1" width="26" height="5.9" rx="4" fill="#FB923C" fill-opacity="0.45" />
     <text x="455" y="470.1" text-anchor="middle" class="mono" fill="#8B949E" font-size="10" font-weight="500">7</text>
     <text x="455" y="502" text-anchor="middle" class="mono" fill="#8B949E" font-size="10.5" font-weight="500">Mon</text>
@@ -128,28 +119,28 @@
     <text x="631" y="455.1" text-anchor="middle" class="mono" fill="#8B949E" font-size="10" font-weight="500">25</text>
     <text x="631" y="502" text-anchor="middle" class="mono" fill="#8B949E" font-size="10.5" font-weight="500">Fri</text>
     <rect x="662" y="384.0" width="26" height="98.0" rx="4" fill="#F59E0B" fill-opacity="0.95" />
-    <text x="675" y="378.0" text-anchor="middle" class="mono" fill="#F1F5F9" font-size="10" font-weight="700">117</text>
-    <text x="675" y="502" text-anchor="middle" class="mono" fill="#F1F5F9" font-size="10.5" font-weight="700">Sat</text>
+    <text x="675" y="378.0" text-anchor="middle" class="mono" fill="#F4F4F5" font-size="10" font-weight="700">117</text>
+    <text x="675" y="502" text-anchor="middle" class="mono" fill="#F4F4F5" font-size="10.5" font-weight="700">Sat</text>
     <rect x="706" y="420.9" width="26" height="61.1" rx="4" fill="#FB923C" fill-opacity="0.45" />
     <text x="719" y="414.9" text-anchor="middle" class="mono" fill="#8B949E" font-size="10" font-weight="500">73</text>
     <text x="719" y="502" text-anchor="middle" class="mono" fill="#8B949E" font-size="10.5" font-weight="500">Sun</text>
     <text x="438" y="530" class="mono" fill="#8B949E" font-size="10">commits by day of week (last 12 months)</text>
 
     <!-- Card 3: Language Share by Bytes -->
-    <rect x="784" y="346" width="372" height="198" rx="12" fill="#151923" stroke="#2A3142" stroke-width="1.2" />
-    <text x="804" y="374" class="mono" fill="#8B949E" font-size="11" font-weight="700" letter-spacing="1">LANGUAGE SHARE (BYTES)</text>
-    <rect x="804" y="400" width="332" height="12" rx="4" fill="#1C212E" />
+    <rect x="784" y="346" width="372" height="198" rx="12" fill="#121620" stroke="#262E3F" stroke-width="1.2" />
+    <text x="804" y="374" class="mono" fill="#8B949E" font-size="11" font-weight="700" letter-spacing="1">REEL FORMAT (BYTES)</text>
+    <rect x="804" y="400" width="332" height="12" rx="4" fill="#1A202E" />
     <rect x="804.0" y="400" width="240.7" height="12" rx="2" fill="#3178C6" />
     <rect x="1044.7" y="400" width="71.0" height="12" rx="2" fill="#3776AB" />
     <rect x="1115.7" y="400" width="9.3" height="12" rx="2" fill="#F7DF1E" />
     <rect x="1125.0" y="400" width="7.0" height="12" rx="2" fill="#E34F26" />
     <rect x="1132.0" y="400" width="4.0" height="12" rx="2" fill="#64748B" />
-    <circle cx="810" cy="434.5" r="4.5" fill="#3178C6" /><text x="822" y="438" class="mono" fill="#F1F5F9" font-size="11.5" font-weight="600">TypeScript</text><text x="1136" y="438" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">72.5%</text>
-    <circle cx="810" cy="455.5" r="4.5" fill="#3776AB" /><text x="822" y="459" class="mono" fill="#F1F5F9" font-size="11.5" font-weight="600">Python</text><text x="1136" y="459" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">21.4%</text>
-    <circle cx="810" cy="476.5" r="4.5" fill="#F7DF1E" /><text x="822" y="480" class="mono" fill="#F1F5F9" font-size="11.5" font-weight="600">JavaScript</text><text x="1136" y="480" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">2.8%</text>
-    <circle cx="810" cy="497.5" r="4.5" fill="#E34F26" /><text x="822" y="501" class="mono" fill="#F1F5F9" font-size="11.5" font-weight="600">HTML</text><text x="1136" y="501" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">2.1%</text>
-    <circle cx="810" cy="518.5" r="4.5" fill="#64748B" /><text x="822" y="522" class="mono" fill="#F1F5F9" font-size="11.5" font-weight="600">Other</text><text x="1136" y="522" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">1.3%</text>
+    <circle cx="810" cy="434.5" r="4.5" fill="#3178C6" /><text x="822" y="438" class="mono" fill="#F4F4F5" font-size="11.5" font-weight="600">TypeScript</text><text x="1136" y="438" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">72.5%</text>
+    <circle cx="810" cy="455.5" r="4.5" fill="#3776AB" /><text x="822" y="459" class="mono" fill="#F4F4F5" font-size="11.5" font-weight="600">Python</text><text x="1136" y="459" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">21.4%</text>
+    <circle cx="810" cy="476.5" r="4.5" fill="#F7DF1E" /><text x="822" y="480" class="mono" fill="#F4F4F5" font-size="11.5" font-weight="600">JavaScript</text><text x="1136" y="480" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">2.8%</text>
+    <circle cx="810" cy="497.5" r="4.5" fill="#E34F26" /><text x="822" y="501" class="mono" fill="#F4F4F5" font-size="11.5" font-weight="600">HTML</text><text x="1136" y="501" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">2.1%</text>
+    <circle cx="810" cy="518.5" r="4.5" fill="#64748B" /><text x="822" y="522" class="mono" fill="#F4F4F5" font-size="11.5" font-weight="600">Other</text><text x="1136" y="522" text-anchor="end" class="mono" fill="#8B949E" font-size="11.5">1.3%</text>
   </g>
 
-  <rect x="6" y="6" width="1188" height="568" rx="16" stroke="#2A3142" stroke-width="1.4" />
+  <rect x="6" y="6" width="1188" height="568" rx="16" stroke="#262E3F" stroke-width="1.4" />
 </svg>
