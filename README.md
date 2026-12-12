@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img alt="Raj Jasani — Cinema Opening Title Card. A 35mm anamorphic viewfinder hunts through scene notes and production tabs, then locks focus onto RAJ JASANI." src="./assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cinema-hero-dark.svg">
+  <img alt="Raj Jasani — Cinema Opening Title Card. A 35mm anamorphic viewfinder hunts through scene notes and production tabs, then locks focus onto RAJ JASANI." src="./assets/cinema-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -16,8 +16,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/signal-dark.svg">
-  <img alt="365-day timeline for RajJasani: 381 takes across 37 shoot days, peak take 64 commits, longest run 4 days, 18 public reels. Formats: TypeScript 72.5%, Python 21.4%, JavaScript 2.8%, HTML 2.1%." src="./assets/signal-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cinema-signal-dark.svg">
+  <img alt="365-day timeline for RajJasani: 381 takes across 37 shoot days, peak take 64 commits, longest run 4 days, 18 public reels. Formats: TypeScript 72.5%, Python 21.4%, JavaScript 2.8%, HTML 2.1%." src="./assets/cinema-signal-light.svg" width="100%">
 </picture>
 </p>
 
@@ -57,7 +57,7 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/end-dark.svg">
-  <img alt="A cinema clapperboard snaps shut: that's a wrap. Raj Jasani." src="./assets/end-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cinema-end-dark.svg">
+  <img alt="A cinema clapperboard snaps shut: that's a wrap. Raj Jasani." src="./assets/cinema-end-light.svg" width="100%">
 </picture>
 </p>

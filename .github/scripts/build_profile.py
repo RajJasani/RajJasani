@@ -861,13 +861,13 @@ def main() -> None:
     stats = analyze_telemetry(raw_data)
 
     for mode in ("dark", "light"):
-        (ASSETS_DIR / f"hero-{mode}.svg").write_text(
+        (ASSETS_DIR / f"cinema-hero-{mode}.svg").write_text(
             build_hero_svg(mode, args.theme, stats), encoding="utf-8"
         )
-        (ASSETS_DIR / f"signal-{mode}.svg").write_text(
+        (ASSETS_DIR / f"cinema-signal-{mode}.svg").write_text(
             build_signal_svg(mode, args.theme, stats), encoding="utf-8"
         )
-        (ASSETS_DIR / f"end-{mode}.svg").write_text(
+        (ASSETS_DIR / f"cinema-end-{mode}.svg").write_text(
             build_end_svg(mode, args.theme, stats), encoding="utf-8"
         )
 
