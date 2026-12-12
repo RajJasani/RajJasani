@@ -31,22 +31,22 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Generate Risograph Stats SVGs
+      - name: Generate Risograph 2026 Recap SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/generate_stats.py
 
-      - name: Validate Generated Stats SVGs
+      - name: Validate Generated Recap SVGs
         run: |
           python -c "
           import xml.etree.ElementTree as ET
-          for p in ['assets/riso-stats-light.svg', 'assets/riso-stats-dark.svg']:
+          for p in ['assets/riso-recap-light.svg', 'assets/riso-recap-dark.svg']:
               ET.parse(p)
               print('Validated:', p)
           "
 
-      - name: Commit Updated Stats
+      - name: Commit Updated Recap
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: update profile stats SVG"
-          file_pattern: "assets/riso-stats-*.svg assets/profile-telemetry.json"
+          commit_message: "chore: update 2026 recap & stats SVGs"
+          file_pattern: "assets/riso-recap-*.svg assets/profile-telemetry.json"

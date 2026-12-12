@@ -243,16 +243,31 @@ Everything below is backed by code I have written and can walk through in an int
   </picture>
 </p>
 
-## 📊 Activity
+## 📊 Activity &amp; 2026 Recap
 
-Stats and the contribution snake below are generated inside this repository by GitHub Actions — no external stats cards that rate-limit or drop offline.
+Stats, monthly recap numbers, and the contribution snake below are generated inside this repository by GitHub Actions — no external stats cards that rate-limit or drop offline.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/riso-stats-dark.svg" />
-    <img src="./assets/riso-stats-light.svg" alt="GitHub activity summary for RajJasani: 381 contributions, 37 active days, 4d longest streak, 18 public repos" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/riso-recap-dark.svg" />
+    <img src="./assets/riso-recap-light.svg" alt="2026 Year in Review for RajJasani: 389 contributions across 37 active days, peak month September (155), peak single day 64 commits, 18 public repos" width="100%" />
   </picture>
 </p>
+
+<details>
+<summary>2026 Recap — numbers, monthly output &amp; sprint highlights</summary>
+
+| Metric | 2026 Total |
+| :--- | :--- |
+| **Total Contributions** | `389` across `37` active days (`10.5` avg per active day) |
+| **Best Month** | **September 2026** — `155` contributions |
+| **Peak Single Day** | **November 1, 2026** — `64` contributions |
+| **Top Coding Sprints** | `110` commits in `4` days (`Sep 23–26`) · `98` commits in `3` days (`Oct 30–Nov 1`) |
+| **Busiest Weekday** | **Saturday** (`125`), followed by **Thursday** (`90`) and **Sunday** (`73`) |
+| **Monthly Breakdown** | `Jul: 1` · `Sep: 155` · `Oct: 79` · `Nov: 121` · `Dec: 33` |
+| **Public Repositories** | `18` repositories (`72.5%` TypeScript · `21.4%` Python · `2.8%` JavaScript · `2.1%` HTML) |
+
+</details>
 
 <p align="center">
   <picture>
