@@ -7,9 +7,10 @@ import html
 import json
 import os
 import re
+import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 USERNAME = "RajJasani"
@@ -26,29 +27,55 @@ LANG_COLORS = {
 }
 
 
-def http_get(url: str) -> str:
-    headers = {"User-Agent": "Mozilla/5.0"}
+def http_request(url: str, data: bytes | None = None, extra_headers: dict[str, str] | None = None) -> str:
+    headers = {"User-Agent": "RajJasani-Profile-Sync"}
     token = os.environ.get("GITHUB_TOKEN")
     if token and "api.github.com" in url:
         headers["Authorization"] = f"Bearer {token}"
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=15) as resp:
+    if extra_headers:
+        headers.update(extra_headers)
+    req = urllib.request.Request(url, data=data, headers=headers)
+    with urllib.request.urlopen(req, timeout=20) as resp:
         return resp.read().decode("utf-8")
 
 
-def fetch_telemetry() -> dict:
-    user = json.loads(http_get(f"https://api.github.com/users/{USERNAME}"))
-    repos = json.loads(http_get(f"https://api.github.com/users/{USERNAME}/repos?per_page=100"))
+def fetch_daily_via_graphql(token: str) -> list[dict]:
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          contributionCalendar {
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    payload = json.dumps({"query": query, "variables": {"login": USERNAME}}).encode("utf-8")
+    raw = http_request(
+        "https://api.github.com/graphql",
+        data=payload,
+        extra_headers={"Content-Type": "application/json", "Authorization": f"Bearer {token}"},
+    )
+    parsed = json.loads(raw)
+    if parsed.get("errors"):
+        raise RuntimeError(f"GraphQL errors: {parsed['errors']}")
+    weeks = parsed["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+    daily = [
+        {"date": day["date"], "count": int(day["contributionCount"])}
+        for w in weeks
+        for day in w["contributionDays"]
+    ]
+    return sorted(daily, key=lambda d: d["date"])[-365:]
 
-    lang_totals: dict[str, int] = {}
-    for r in repos:
-        if r.get("fork"):
-            continue
-        langs = json.loads(http_get(r["languages_url"]))
-        for k, v in langs.items():
-            lang_totals[k] = lang_totals.get(k, 0) + int(v)
 
-    contrib_html = http_get(f"https://github.com/users/{USERNAME}/contributions")
+def fetch_daily_via_html() -> list[dict]:
+    contrib_html = http_request(f"https://github.com/users/{USERNAME}/contributions")
     cells = dict(
         re.findall(
             r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*id="(contribution-day-component-[^"]+)"',
@@ -69,31 +96,70 @@ def fetch_telemetry() -> dict:
             contrib_html,
         )
     )
-
     daily = []
     for dt, cid in sorted(cells.items()):
         m = re.match(r"(\d+)\s+contribution", tips.get(cid, ""))
         daily.append({"date": dt, "count": int(m.group(1)) if m else 0})
+    return daily[-365:]
+
+
+def fetch_all_repos() -> list[dict]:
+    repos: list[dict] = []
+    page = 1
+    while True:
+        batch = json.loads(
+            http_request(f"https://api.github.com/users/{USERNAME}/repos?per_page=100&page={page}")
+        )
+        if not batch:
+            break
+        repos.extend(batch)
+        if len(batch) < 100:
+            break
+        page += 1
+    return repos
+
+
+def fetch_telemetry() -> dict:
+    user = json.loads(http_request(f"https://api.github.com/users/{USERNAME}"))
+    repos = fetch_all_repos()
+
+    lang_totals: dict[str, int] = {}
+    for r in repos:
+        if r.get("fork"):
+            continue
+        langs = json.loads(http_request(r["languages_url"]))
+        for k, v in langs.items():
+            lang_totals[k] = lang_totals.get(k, 0) + int(v)
+
+    token = os.environ.get("GITHUB_TOKEN")
+    daily: list[dict] = []
+    if token:
+        try:
+            daily = fetch_daily_via_graphql(token)
+        except Exception as exc:
+            print(f"[warn] GraphQL calendar failed ({exc}); falling back to HTML endpoint.")
+    if len(daily) < 300:
+        daily = fetch_daily_via_html()
+
+    if len(daily) < 300:
+        raise RuntimeError(f"Unexpectedly short contribution calendar ({len(daily)} days); aborting update.")
 
     return {
         "username": USERNAME,
         "public_repos": int(user.get("public_repos", len(repos))),
         "followers": int(user.get("followers", 0)),
         "languages": lang_totals,
-        "daily": daily[-365:],
-        "synced_at": datetime.utcnow().strftime("%Y-%m-%d"),
+        "daily": daily,
+        "synced_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
     }
 
 
 def load_data(offline: bool = False) -> dict:
-    if not offline:
-        try:
-            data = fetch_telemetry()
-            CACHE_PATH.write_text(json.dumps(data, indent=2), encoding="utf-8")
-            return data
-        except Exception as exc:
-            print(f"[warn] Live fetch skipped ({exc}); using cached telemetry.")
-    return json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+    if offline:
+        return json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+    data = fetch_telemetry()
+    CACHE_PATH.write_text(json.dumps(data, indent=2), encoding="utf-8")
+    return data
 
 
 def compute_metrics(data: dict) -> dict:
@@ -174,8 +240,6 @@ def render_svg(mode: str, m: dict) -> str:
 
 
 def main() -> None:
-    import sys
-
     offline = "--offline" in sys.argv
     metrics = compute_metrics(load_data(offline=offline))
     for mode in ("light", "dark"):
