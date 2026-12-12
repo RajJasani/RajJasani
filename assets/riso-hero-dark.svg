@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none" role="img" aria-label="Raj Jasani — First-year CSE AI &amp; ML student building full-stack and AI systems">
+  <defs>
+    <pattern id="risoDotsD" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F4EEE1" fill-opacity="0.09" />
+    </pattern>
+    <clipPath id="sheetD">
+      <rect x="4" y="4" width="892" height="242" rx="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#sheetD)">
+    <rect x="4" y="4" width="892" height="242" fill="#18181B" />
+    <rect x="4" y="4" width="892" height="242" fill="url(#risoDotsD)" />
+    <!-- Misregistered Risograph Geometric Shapes -->
+    <g>
+      <rect x="650" y="38" width="118" height="118" rx="12" fill="#3B5BFF" fill-opacity="0.9">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 5,-4; 0,0" dur="7s" repeatCount="indefinite" />
+      </rect>
+      <circle cx="776" cy="148" r="60" fill="#FF5A36" fill-opacity="0.86">
+        <animateTransform attributeName="transform" type="translate" values="0,0; -5,4; 0,0" dur="6s" repeatCount="indefinite" />
+      </circle>
+      <rect x="706" y="102" width="84" height="84" rx="42" fill="#F59E0B" fill-opacity="0.78" />
+      <rect x="642" y="168" width="66" height="28" rx="6" fill="#10B981" fill-opacity="0.95" />
+      <text x="675" y="186" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#18181B">SDE</text>
+    </g>
+    <!-- Top Print Metadata -->
+    <circle cx="48" cy="40" r="5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="62" y="44" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#F4EEE1" letter-spacing="1.2">EDITION 2026 // MIRAI SCHOOL OF TECHNOLOGY</text>
+    <!-- Risograph Misregistered Headline -->
+    <text x="45" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="#FF5A36" fill-opacity="0.55" letter-spacing="-1.8">RAJ JASANI</text>
+    <text x="42" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="#F4EEE1" letter-spacing="-1.8">RAJ JASANI</text>
+    <!-- Subtitle -->
+    <text x="44" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F4EEE1" fill-opacity="0.9">1st-Year B.Tech CSE (AI &amp; ML) · Targeting SDE Roles</text>
+    <!-- Animated Registration Ink Rule -->
+    <line x1="44" y1="188" x2="590" y2="188" stroke="#F4EEE1" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="4 4" />
+    <rect x="44" y="185" width="72" height="6" rx="3" fill="#F59E0B">
+      <animate attributeName="x" values="44;518;44" dur="6.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="44" y="216" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#10B981">GITHUB: @RAJJASANI  ·  FULL-STACK · APPLIED AI · SYSTEMS</text>
+  </g>
+  <!-- Corner Registration Marks + Outer Border -->
+  <rect x="4" y="4" width="892" height="242" rx="14" stroke="#F4EEE1" stroke-opacity="0.28" stroke-width="1.8" />
+  <path d="M18 28 H30 M24 22 V34 M870 28 H882 M876 22 V34 M18 222 H30 M24 216 V228 M870 222 H882 M876 216 V228" stroke="#FF5A36" stroke-width="1.6" />
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" fill="none" role="img" aria-label="Section divider">
+  <line x1="12" y1="12" x2="888" y2="12" stroke="#18181B" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="4 6" />
+  <circle cx="450" cy="12" r="4.5" fill="#FF5A36" />
+  <circle cx="450" cy="12" r="8" stroke="#3B5BFF" stroke-width="1.2" />
+  <rect x="40" y="10" width="28" height="4" rx="2" fill="#10B981">
+    <animate attributeName="x" values="40;832;40" dur="8s" repeatCount="indefinite" />
+  </rect>
+</svg>
