@@ -250,22 +250,20 @@ Stats, monthly recap numbers, and the contribution snake below are generated ins
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/riso-recap-dark.svg" />
-    <img src="./assets/riso-recap-light.svg" alt="2026 Year in Review for RajJasani: 389 contributions across 37 active days, peak month September (155), peak single day 64 commits, 18 public repos" width="100%" />
+    <img src="./assets/riso-recap-light.svg" alt="2026 Year in Review for RajJasani: monthly output, weekday rhythm, language mix, and live contribution totals" width="100%" />
   </picture>
 </p>
 
 <details>
-<summary>2026 Recap — numbers, monthly output &amp; sprint highlights</summary>
+<summary>2026 Recap — milestone highlights &amp; locked monthly archive</summary>
 
-| Metric | 2026 Total |
+| Milestone | 2026 Fact |
 | :--- | :--- |
-| **Total Contributions** | `389` across `37` active days (`10.5` avg per active day) |
 | **Best Month** | **September 2026** — `155` contributions |
 | **Peak Single Day** | **November 1, 2026** — `64` contributions |
 | **Top Coding Sprints** | `110` commits in `4` days (`Sep 23–26`) · `98` commits in `3` days (`Oct 30–Nov 1`) |
-| **Busiest Weekday** | **Saturday** (`125`), followed by **Thursday** (`90`) and **Sunday** (`73`) |
-| **Monthly Breakdown** | `Jul: 1` · `Sep: 155` · `Oct: 79` · `Nov: 121` · `Dec: 33` |
-| **Public Repositories** | `18` repositories (`72.5%` TypeScript · `21.4%` Python · `2.8%` JavaScript · `2.1%` HTML) |
+| **Completed Months** | `Jul: 1` · `Sep: 155` · `Oct: 79` · `Nov: 121` *(Dec &amp; YTD live in the card above)* |
+| **Language Mix** | `TypeScript` · `Python` · `JavaScript` · `HTML` across `18` public repositories |
 
 </details>
 
